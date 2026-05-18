@@ -1,0 +1,113 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+body{
+background:#0f172a;
+color:white;
+}
+header{
+padding:20px 10%;
+background:#111827;
+position:sticky;
+top:0;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+nav a{
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+.logo{
+font-size:28px;
+color:#38bdf8;
+}
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+.hero h1{
+font-size:55px;
+color:#38bdf8;
+}
+.hero h2{
+margin:15px 0;
+font-size:28px;
+}
+.hero p{
+max-width:700px;
+margin:auto;
+line-height:1.7;
+}
+.buttons{
+margin-top:25px;
+}
+.btn,.btn2{
+padding:12px 24px;
+margin:10px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+}
+.btn{
+background:#38bdf8;
+color:black;
+}
+.btn2{
+border:2px solid #38bdf8;
+color:#38bdf8;
+}
+.section{
+padding:80px 10%;
+}
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+color:#38bdf8;
+}
+.card,.project-card,.contact-box{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+line-height:1.8;
+}
+.skills-container{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+}
+.skill{
+background:#38bdf8;
+color:black;
+padding:12px 20px;
+border-radius:30px;
+font-weight:600;
+}
+.project-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+footer{
+text-align:center;
+padding:20px;
+background:#111827;
+}
